@@ -1,0 +1,5 @@
+{
+  "cookie": "填入你的闲鱼Cookie，格式类似：_m_h5_tk=xxxxxxxx; _m_h5_tk_enc=xxxxxxxx; 其他cookie参数...",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0",
+  "note": "请将此文件复制为 cookie_config.json 并填入真实的cookie值"
+}

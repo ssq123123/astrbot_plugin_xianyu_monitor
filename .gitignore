@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Cookie和敏感配置文件
+cookie_config.json
+xianyu_cookie.json
+*.cookie
+
+# 数据文件
+xianyu_monitor_data/
+user_configs.json
+found_items.json
+file_history.json
+
+# 图片文件
+images/
+xianyu_images/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Excel文件
+*.xlsx
+*.xls
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+
+# 临时文件
+tmp/
+temp/
